@@ -1,0 +1,17 @@
+{
+  "name": "pstack",
+  "displayName": "pstack",
+  "version": "0.15.51-agnostic.1",
+  "description": "if you want to go fast, go deep first. pstack helps you write less, but higher quality code. rigorous agent workflows you can parallelize with confidence.",
+  "author": {
+    "name": "Lauren Tan (platform-agnostic fork by TUCU-Adam)"
+  },
+  "homepage": "https://github.com/TUCU-Adam/pstack",
+  "repository": "https://github.com/TUCU-Adam/pstack",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "/setup-pstack configure models and reasoning budget",
+    "/poteto-mode investigate and fix a bug with repro first",
+    "/poteto-help which skill should I use for my task?"
+  ]
+}
